@@ -1,4 +1,4 @@
-module github.com/maticnetwork/ethstats-backend
+module github.com/0xPolygon/ethstats-backend
 
 go 1.17
 

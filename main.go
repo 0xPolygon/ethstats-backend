@@ -7,8 +7,8 @@ import (
 	"os/signal"
 	"syscall"
 
+	"github.com/0xPolygon/ethstats-backend/ethstats"
 	"github.com/hashicorp/go-hclog"
-	"github.com/maticnetwork/ethstats-backend/ethstats"
 )
 
 var (

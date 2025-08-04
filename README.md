@@ -57,7 +57,7 @@ $ WS_SECRET="secret2" npm start
 
 
 ## Run local docker compose environment
-- ``` git clone https://github.com/maticnetwork/reorgs-frontend.git```
+- ``` git clone https://github.com/0xPolygon/reorgs-frontend.git```
 - ```cd reorgs-frontend```
 - ```git checkout localhost```
 - ```sudo docker build -t ethstats-frontend .```
